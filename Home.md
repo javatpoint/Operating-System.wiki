@@ -11,7 +11,7 @@ This is an essential feature of multitasking operating systems. It is possible t
 
 However, the context switching process required a series of steps. It is impossible to switch a process directly from its current state to the ready. It is necessary to save the context for that process. If you don't save the context of any particular process, the next time the process comes back to the CPU for execution, the process will begin execution from the beginning. It should execute from the point it left the CPU during its previous execution. Before any other processes are started, it is important to save the context.
 
-A context refers to the contents of a CPU’s registers at any given time. These are some reasons context switching may occur:
+A context refers to the contents of a [CPU’s registers](https://www.tutorialandexample.com/cpu-registers/) at any given time. These are some reasons context switching may occur:
 
 If a high-priority process is in the ready state. If this happens, it is best to stop the execution of the running process and give the CPU access to the process with higher priority.
 If there is an interruption, the process should be stopped. The CPU should then handle the interrupt before proceeding with any other tasks.
